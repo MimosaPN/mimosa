@@ -149,7 +149,7 @@ h1,h2,h3,p{margin:0}
 <h2 style="font-family:'Shippori Mincho',serif;font-size:32px;line-height:1.5">編集を担当するのは、現役の書籍編集者です</h2>
 <p style="font-size:16px"><b>石井絵里加（いしい・えりか）</b><br>大学院で認知心理学と脳科学を学び、システムエンジニアを経て、出版業界に入る。<br>ビジネス書や自己啓発書、実用書など計100冊ほどに携わる。
 会社に属していてもつくれない本をつくりたいと思い、自身の出版社をはじめる。<br>本を出したい経営者さんや著者さんに寄り添った出版を心がけている。</p>
-<p style="font-size:16px">話題性やフォロワーの数だけでなく、届けたい人に届く本を。あなたの経験を、読者の道しるべになる一冊に仕上げます。</p>
+<p style="font-size:16px">話題性やフォロワーの数だけでなく、届けたい人に届く本を。<br>あなたの経験を、読者の道しるべになる１冊に仕上げます。</p>
 </div>
 </div>
 </section>
@@ -166,7 +166,7 @@ h1,h2,h3,p{margin:0}
 </div>
 <div style="border-top:1px solid #D9D4C3;padding-top:20px;display:flex;flex-direction:column;gap:8px">
 <h3 style="font-size:18px">Q. 本はどこで買えますか？</h3>
-<p style="font-size:16px">A. 全国の書店（取り寄せを含む）とAmazonでお買い求めいただけます。</p>
+<p style="font-size:16px">A. 全国の書店（取り寄せを含む）とAmazonなどでお買い求めいただけます。</p>
 </div>
 <div style="border-top:1px solid #D9D4C3;border-bottom:1px solid #D9D4C3;padding:20px 0;display:flex;flex-direction:column;gap:8px">
 <h3 style="font-size:18px">Q. 自分の本を販売してもいいですか？</h3>
