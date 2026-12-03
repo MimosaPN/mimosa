@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ミモザ堂のわだち出版</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF7}
+a{color:#3A4031}a:hover{color:#23271D}
+h1,h2,h3,p{margin:0}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="font-family:'Zen Kaku Gothic New',sans-serif;color:#3A4031;background:#FFFDF7;line-height:1.8">
+
+<header style="max-width:1200px;margin:0 auto;padding:24px 32px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center">
+<div style="display:flex;align-items:baseline;gap:12px">
+<span style="font-size:14px;color:#5E6650">ミモザ堂の</span>
+<span style="font-family:'Shippori Mincho',serif;font-size:24px;font-weight:700">わだち出版</span>
+</div>
+<nav style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;font-size:15px">
+<a href="#about" style="text-decoration:none">わだち出版とは</a>
+<a href="#flow" style="text-decoration:none">制作の流れ</a>
+<a href="#price" style="text-decoration:none">参加内容</a>
+<a href="#faq" style="text-decoration:none">よくある質問</a>
+<a href="#entry" style="text-decoration:none;background:#E8B84B;color:#23271D;font-weight:700;padding:12px 22px;border-radius:999px">無料説明会</a>
+</nav>
+</header>
+
+<section style="max-width:1200px;margin:0 auto;padding:72px 32px 104px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<p style="font-size:15px;letter-spacing:0.2em;color:#6B5110;font-weight:700">15〜20人で、１冊の本をつくる</p>
+<h1 style="font-family:'Shippori Mincho',serif;font-size:56px;line-height:1.45;font-weight:700">あなたが歩いた跡が、<br>誰かの道になる。</h1>
+<p style="font-size:18px;max-width:560px">ひとりでは語りきれないことを、みんなで１冊に。<br>現役の書籍編集者が、参加者全員の原稿を編集し、全国の書店に届けます。</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a href="#entry" style="text-decoration:none;background:#E8B84B;color:#23271D;font-weight:700;font-size:17px;padding:18px 36px;border-radius:999px">無料説明会に申し込む</a>
+<a href="#price" style="text-decoration:none;border:1.5px solid #3A4031;font-weight:700;font-size:17px;padding:16px 34px;border-radius:999px">詳細を見る</a>
+</div>
+</div>
+</section>
+
+<section id="about" style="background:#3A4031;color:#FFFDF7">
+<div style="max-width:1200px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px;max-width:720px">
+<p style="font-size:14px;letter-spacing:0.2em;color:#E8B84B;font-weight:700">ABOUT</p>
+<h2 style="font-family:'Shippori Mincho',serif;font-size:38px;line-height:1.5">わだち出版とは</h2>
+<p style="font-size:17px">先を歩いた人の轍（わだち）は、あとに続く人の道になります。あなたの経験も、きっと誰かの道しるべになる。わだち出版は、同じテーマに経験を持つ15〜20人が1人十数ページずつ書き、１冊の本をつくる共著出版サービスです。</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 300px;background:#464D3B;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<p style="font-family:'Shippori Mincho',serif;font-size:44px;color:#E8B84B;line-height:1">01</p>
+<h3 style="font-size:21px">取材をもとに、ライターが原稿に</h3>
+<p style="font-size:15px">お話を伺い、ライターが１人十数ページの原稿にまとめます。文章を書く必要はありません。</p>
+</div>
+<div style="flex:1 1 300px;background:#464D3B;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<p style="font-family:'Shippori Mincho',serif;font-size:44px;color:#E8B84B;line-height:1">02</p>
+<h3 style="font-size:21px">現役編集者が全員の原稿を編集</h3>
+<p style="font-size:15px">書籍編集の現場にいる編集者が、１人ひとりの原稿に向き合い、読者に届く文章に整えます。</p>
+</div>
+<div style="flex:1 1 300px;background:#464D3B;border-radius:16px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<p style="font-family:'Shippori Mincho',serif;font-size:44px;color:#E8B84B;line-height:1">03</p>
+<h3 style="font-size:21px">全国の書店・Amazonで販売</h3>
+<p style="font-size:15px">ISBN付きの書籍として、全国の書店とAmazonなどに流通します。名刺がわりにもなる１冊です。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width:1200px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:40px">
+<h2 style="font-family:'Shippori Mincho',serif;font-size:38px;line-height:1.5">こんな方に、おすすめです</h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 320px;background:#FFFFFF;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(58,64,49,0.08);display:flex;gap:16px;align-items:flex-start">
+<span aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:999px;background:#E8B84B;margin-top:4px"></span>
+<p style="font-size:17px">本を出してみたいけれど、１冊分を書ける自信がない</p>
+</div>
+<div style="flex:1 1 320px;background:#FFFFFF;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(58,64,49,0.08);display:flex;gap:16px;align-items:flex-start">
+<span aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:999px;background:#E8B84B;margin-top:4px"></span>
+<p style="font-size:17px">自分の経験を、同じ道を歩く誰かの役に立てたい</p>
+</div>
+<div style="flex:1 1 320px;background:#FFFFFF;border-radius:16px;padding:28px;box-shadow:0 2px 12px rgba(58,64,49,0.08);display:flex;gap:16px;align-items:flex-start">
+<span aria-hidden="true" style="flex:none;width:28px;height:28px;border-radius:999px;background:#E8B84B;margin-top:4px"></span>
+<p style="font-size:17px">仕事の信頼につながる「著書」を持ちたい</p>
+</div>
+</div>
+</section>
+
+<section id="flow" style="background:#F6F1E2">
+<div style="max-width:1200px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px">
+<h2 style="font-family:'Shippori Mincho',serif;font-size:38px;line-height:1.5">制作の流れ</h2>
+<p style="font-size:17px">お申し込みから刊行まで、約６〜７ヶ月です。</p>
+</div>
+<ol style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:20px">
+<li style="flex:1 1 240px;background:#FFFFFF;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;color:#6B5110">STEP 1｜約２ヶ月</span>
+<h3 style="font-size:20px">説明会・お申し込み</h3>
+<p style="font-size:15px">本のテーマと進め方をご説明します。12名に達した時点で刊行が決まります。</p>
+</li>
+<li style="flex:1 1 240px;background:#FFFFFF;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;color:#6B5110">STEP 2｜約1.5ヶ月</span>
+<h3 style="font-size:20px">オンライン取材・原稿作成</h3>
+<p style="font-size:15px">あなたの経験をじっくり伺い、ライターが原稿にまとめます。内容はご確認いただけます。</p>
+</li>
+<li style="flex:1 1 240px;background:#FFFFFF;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;color:#6B5110">STEP 3｜約２ヶ月</span>
+<h3 style="font-size:20px">編集・校正</h3>
+<p style="font-size:15px">編集者が全員の原稿を編集し、プロの校正を経て仕上げます。</p>
+</li>
+<li style="flex:1 1 240px;background:#3A4031;color:#FFFDF7;border-radius:16px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-size:14px;font-weight:700;color:#E8B84B">STEP 4｜約１ヶ月</span>
+<h3 style="font-size:20px">刊行・全国流通</h3>
+<p style="font-size:15px">印刷・製本ののち、全国の書店とAmazonなどで発売。献本として、５冊をお届けします。</p>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="price" style="max-width:1200px;margin:0 auto;padding:96px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px">
+<h2 style="font-family:'Shippori Mincho',serif;font-size:38px;line-height:1.5">参加内容</h2>
+<p style="font-size:17px">出版に必要なことは、すべて含まれています。</p>
+<p style="font-size:15px;color:#5E6650">ご自分ひとりの１冊をつくりたい方は、<a href="https://mimosa.mimosa-partners.com/mimosado/hiraku/">ミモザ堂のひらく出版</a>をご覧ください。</p>
+</div>
+<div style="flex:999 1 560px;min-width:0;background:#FFFFFF;border-radius:20px;padding:40px;box-shadow:0 4px 20px rgba(58,64,49,0.10);display:flex;flex-direction:column;gap:28px">
+<span style="font-size:20px;font-weight:700">参加費に含まれるもの</span>
+<ul style="margin:0;padding:0 0 0 20px;display:flex;flex-direction:column;gap:6px;font-size:16px">
+<li>十数ページ分の掲載</li>
+<li>プロフィールやQRコードの掲載</li>
+<li>オンライン取材とライターによる原稿作成</li>
+<li>編集者による編集、プロの校正</li>
+<li>ISBN取得、全国の書店とAmazonでの販売</li>
+<li>献本５冊（追加購入では、著者割引あり）</li>
+</ul>
+<div style="background:#FBF1D6;border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:4px">
+<span style="font-weight:700;font-size:16px">現在、創刊記念の特別価格でご案内中</span>
+<span style="font-size:15px">参加費の詳細は、無料説明会でご案内します。</span>
+</div>
+</div>
+</section>
+
+<section style="background:#F6F1E2">
+<div style="max-width:1200px;margin:0 auto;padding:96px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div aria-label="編集者の写真" role="img" style="flex:0 0 220px;height:220px;border-radius:999px;background:#E3DCC6;display:flex;align-items:center;justify-content:center;font-size:14px;color:#5E6650">[写真]</div>
+<div style="flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<p style="font-size:14px;letter-spacing:0.2em;color:#6B5110;font-weight:700">EDITOR</p>
+<h2 style="font-family:'Shippori Mincho',serif;font-size:32px;line-height:1.5">編集を担当するのは、現役の書籍編集者です</h2>
+<p style="font-size:16px"><b>石井絵里加（いしい・えりか）</b><br>大学院で認知心理学と脳科学を学び、システムエンジニアを経て、出版業界に入る。<br>ビジネス書や自己啓発書、実用書など計100冊ほどに携わる。
+会社に属していてもつくれない本をつくりたいと思い、自身の出版社をはじめる。<br>本を出したい経営者さんや著者さんに寄り添った出版を心がけている。</p>
+<p style="font-size:16px">話題性やフォロワーの数だけでなく、届けたい人に届く本を。あなたの経験を、読者の道しるべになる一冊に仕上げます。</p>
+</div>
+</div>
+</section>
+
+<section id="faq" style="max-width:880px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:28px">
+<h2 style="font-family:'Shippori Mincho',serif;font-size:38px;line-height:1.5">よくある質問</h2>
+<div style="border-top:1px solid #D9D4C3;padding-top:20px;display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:18px">Q. 文章を書くのが苦手でも大丈夫ですか？</h3>
+<p style="font-size:16px">A. はい。オンラインでお話を伺い、ライターが原稿にまとめます。ご自身で文章を書く必要はありません。</p>
+</div>
+<div style="border-top:1px solid #D9D4C3;padding-top:20px;display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:18px">Q. 人数が集まらなかった場合は？</h3>
+<p style="font-size:16px">A. 12名に達した時点で刊行が決まります。達しなかった場合は、次回の刊行にお振り替えいたします。</p>
+</div>
+<div style="border-top:1px solid #D9D4C3;padding-top:20px;display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:18px">Q. 本はどこで買えますか？</h3>
+<p style="font-size:16px">A. 全国の書店（取り寄せを含む）とAmazonでお買い求めいただけます。</p>
+</div>
+<div style="border-top:1px solid #D9D4C3;border-bottom:1px solid #D9D4C3;padding:20px 0;display:flex;flex-direction:column;gap:8px">
+<h3 style="font-size:18px">Q. 自分の本を販売してもいいですか？</h3>
+<p style="font-size:16px">A. はい。献本や著者割引で購入した本を、セミナーやお店で販売していただけます。</p>
+</div>
+</section>
+
+<section id="entry" style="background:#3A4031;color:#FFFDF7">
+<div style="max-width:880px;margin:0 auto;padding:104px 32px;display:flex;flex-direction:column;gap:28px;align-items:center;text-align:center">
+<h2 style="font-family:'Shippori Mincho',serif;font-size:40px;line-height:1.5">あなたの歩みを、<br>誰かのわだちに。</h2>
+<p style="font-size:17px">まずは無料のオンライン説明会で、本のテーマと進め方をご確認ください。</p>
+<a href="#" style="text-decoration:none;background:#E8B84B;color:#23271D;font-weight:700;font-size:18px;padding:20px 44px;border-radius:999px">無料説明会に申し込む</a>
+</div>
+</section>
+
+<footer style="max-width:1200px;margin:0 auto;padding:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:13px;color:#5E6650">
+<span>ミモザ堂（ミモザパートナーズ合同会社）</span>
+<span>© Mimosa Partners LLC</span>
+</footer>
+
+</div>
+</body>
+</html>
